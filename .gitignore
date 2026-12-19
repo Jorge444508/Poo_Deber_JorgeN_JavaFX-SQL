@@ -1,0 +1,60 @@
+# ===== Maven / Build =====
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# ===== IntelliJ IDEA =====
+.idea/
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+
+# ===== Eclipse =====
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# ===== NetBeans =====
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ===== VS Code =====
+.vscode/
+
+# ===== macOS / Windows / Linux =====
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ===== Logs y temporales =====
+*.log
+*.tmp
+*.bak
+
+# ===== Credenciales locales (seguridad) =====
+# Si en algún momento usas archivos locales para credenciales, ignóralos:
+# *.properties.local
+# .env
+# config-local.json
+
+# ===== Documentación y base de datos: NO ignorar =====
+# sql/instituto.sql y capturas/ deben subirse al repo (no ponerlos aquí)
